@@ -1,0 +1,34 @@
+### 이벤트
+- 플레이어가 특정 발판 충돌 시 이벤트 발생 (적이 나타남 등)
+- https://maplestoryworlds-creators.nexon.com/ko/docs?postId=175 (엔티티 충돌)
+- https://maplestoryworlds-creators.nexon.com/ko/docs?postId=176 (엔티티 이벤트)
+
+### 아이템, 인벤토리 시스템
+- 열쇠(카드키) 등 소유 시 특정 오브젝트 활성화를 위해서 아이템, 인벤토리 기능 구현
+- https://maplestoryworlds-creators.nexon.com/ko/docs/?postId=66 (아이템 생성 및 삭제)
+- https://maplestoryworlds-creators.nexon.com/ko/apiReference/Components/InventoryComponent (인벤토리 컴포넌트)
+- https://maplestoryworlds-creators.nexon.com/ko/docs?postId=942 (인벤토리 스크립트 작성 예시)
+- https://maplestoryworlds-creators.nexon.com/ko/docs/?postId=686 (엔티티 상태 변화)
+
+
+### 맵 제작 참고 문서
+- https://maplestoryworlds-creators.nexon.com/ko/docs/?postId=1040 (렉트 타일 제작)
+- https://maplestoryworlds-creators.nexon.com/ko/docs?postId=687 (아틀라스 활용)
+- https://maplestoryworlds-creators.nexon.com/ko/docs/?postId=1322 (맵 생성 및 삭제, 맵 구성 기획에 따라 참고 할만한 문서)
+
+### 몬스터
+- https://maplestoryworlds-creators.nexon.com/ko/docs?postId=562 (행동 트리를 활용한 AI 만들기)
+- https://maplestoryworlds-creators.nexon.com/ko/docs?postId=204 (몬스터 스폰)
+- https://maplestoryworlds-creators.nexon.com/ko/docs/?postId=206 (공격과 피격)
+
+### 오브젝트 충돌
+- https://maplestoryworlds-creators.nexon.com/ko/docs/?postId=1141 (장애물 만들기)
+
+### 플레이어 캐릭터 설정과 제어
+- https://maplestoryworlds-creators.nexon.com/ko/docs/?postId=547
+
+### 그외 참고
+- https://youtu.be/R-_oQ_yccQE?si=vCfQeJQo4OkUl70n (메이플스토리 월드 가이드 영상)
+- https://maplestoryworlds-creators.nexon.com/ko/resource?postId=1091 (슈피겔만 게임 제작 가이드, 메이플 데바데)
+
+
